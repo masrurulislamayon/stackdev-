@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect } from 'react';
 import { domAnimation, LazyMotion, MotionConfig } from 'motion/react';
 import { HelmetProvider } from 'react-helmet-async';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { CookieConsentBanner } from '@/src/components/layout/CookieConsentBanner';
 import { ErrorBoundary, RouteErrorBoundary } from '@/src/components/layout/ErrorBoundary';
 import { Layout } from '@/src/components/layout/Layout';
@@ -133,6 +134,7 @@ export default function App() {
           </MotionConfig>
         </LazyMotion>
       </HelmetProvider>
+      <SpeedInsights />
     </ErrorBoundary>
   );
 }
