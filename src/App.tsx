@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { domAnimation, LazyMotion, MotionConfig } from 'motion/react';
 import { HelmetProvider } from 'react-helmet-async';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
@@ -128,6 +129,7 @@ export default function App() {
                   </Routes>
                   <CookieConsentBanner />
                 </BrowserRouter>
+                <Analytics />
               </LanguageProvider>
             </ThemeProvider>
           </MotionConfig>
